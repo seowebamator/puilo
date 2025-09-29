@@ -3,18 +3,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Puilo\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-02-06 05:55+0200\n"
+"POT-Creation-Date: 2025-09-29 12:02+0300\n"
 "PO-Revision-Date: 2015-12-28 10:41+0200\n"
 "Last-Translator: Webamator <webamator@bigmir.net>\n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: __;_e;__ngettext:1,2;_c\n"
 "X-Poedit-Basepath: ../..\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 2.3\n"
+"X-Generator: Poedit 3.4.2\n"
 "X-Poedit-SearchPath-0: puilo\n"
 
 #. Author of the plugin
@@ -30,45 +30,46 @@ msgid "Puilo"
 msgstr ""
 
 #. Description of the plugin
-msgid "This plugin replaces the surname of Russian dictator Vladimir Putin in WordPress publications. More see <a href=\"https://en.wikipedia.org/wiki/Putin_khuilo!\" target=\"_blank\">Putin khuilo!</a> in Wikipedia."
+msgid "This plugin replaces the surname of Russian dictator Vladimir Putin in WordPress publications. More see <a href=\"https://en.wikipedia.org/wiki/Putin_khuilo!\" target=\"_blank\">in Wikipedia</a>."
 msgstr ""
 
 #. Plugin URI of the plugin
 msgid "https://www.helper-wp.com/plugins/puilo/"
 msgstr ""
 
-#: puilo/puilo.php:69 puilo/puilo.php:188
-msgid "Puilo Settings"
-msgstr ""
-
-#: puilo/puilo.php:76
+#: puilo/includes/puilo-admin.php:21
 msgid "Settings"
 msgstr ""
 
-#: puilo/puilo.php:171
-msgid "Your settings are saved"
+#: puilo/includes/puilo-admin.php:35 puilo/includes/puilo-admin.php:36
+#: puilo/includes/puilo-admin.php:201
+msgid "Puilo Settings"
 msgstr ""
 
-#: puilo/puilo.php:181
-msgid "Your settings are dropped"
+#: puilo/includes/puilo-admin.php:128
+msgid "Where and How to Replace"
 msgstr ""
 
-#: puilo/puilo.php:196
+#: puilo/includes/puilo-admin.php:135
 msgid "Replaces in post title"
 msgstr ""
 
-#: puilo/puilo.php:202
+#: puilo/includes/puilo-admin.php:143
 msgid "Replaces in post content"
 msgstr ""
 
-#: puilo/puilo.php:208
+#: puilo/includes/puilo-admin.php:151
 msgid "Replace on"
 msgstr ""
 
-#: puilo/puilo.php:217
+#: puilo/includes/puilo-admin.php:209
+msgid "Your settings are dropped"
+msgstr ""
+
+#: puilo/includes/puilo-admin.php:220
 msgid "Save Changes"
 msgstr ""
 
-#: puilo/puilo.php:219
-msgid "Default Settings"
+#: puilo/includes/puilo-admin.php:221
+msgid "Default Setting"
 msgstr ""

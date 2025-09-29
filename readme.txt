@@ -1,15 +1,15 @@
 === Puilo ===
 Contributors: Webamator
-Donate link: http://www.savelivestogether.org/donate/
-Tags: rename, Putin
-Requires at least: 4.8.3
-Tested up to: 6.8.2
-Requires PHP: 5.6
-Stable tag: 1.3.2
+Donate link: https://www.paypal.com/donate/?hosted_button_id=E3PFX4WXM3BMN
+Tags: rename, dictator
+Requires at least: 5.2
+Tested up to: 6.8
+Requires PHP: 7.4
+Stable tag: 1.3.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-This plugin replaces the surname of Russian dictator Vladimir Putin in WordPress publications.
+Short Description: This plugin replaces the surname of Russian dictator Vladimir Putin in WordPress publications.
 
 == Description ==
 
@@ -24,13 +24,20 @@ In March 2014 this Ukrainian and Russian slogan was performed in its current for
 
 == Frequently Asked Questions ==
 
-= Why Putin khuilo? =
-
-Khuilo it is written in Wikipedia, is it the most similar to the Ukrainian word Хуйло.
-
 = Can you change the plug-in for other languages? =
 
 Sure. Contact me on wordpress.org
+
+= I found a bug =
+
+Please report it via the [Plugin page on my blog](https://www.helper-wp.com/plugins/puilo/), [leave a comment in a post about Puilo](https://wordpress.org/plugins/puilo/) or [create a new topic on the wordpress.org forum](https://wordpress.org/support/plugin/puilo/).
+
+= I want to help =
+
+* Report any bugs you find
+* [Confirm compatibility with your WP version on wordpress.org](https://wordpress.org/plugins/puilo/)
+* [Rate the plugin on wordpress.org](https://wordpress.org/plugins/puilo/)
+* [Help improve translations](https://translate.wordpress.org/projects/wp-plugins/puilo/)
 
 == Screenshots ==
 
@@ -40,6 +47,9 @@ Sure. Contact me on wordpress.org
 == Changelog ==
 
 For more information, see https://www.helper-wp.com/plugins/puilo/
+
+= 1.3.3 =
+* IMPROVED: Small refactored code for better readability
 
 = 1.3.2 =
 
@@ -72,6 +82,10 @@ For more information, see https://www.helper-wp.com/plugins/puilo/
 * Write simple plugin.
 
 == Upgrade Notice ==
+
+= 1.3.3 =
+
+This version includes small code refactoring for better readability.
 
 = 1.3.2 = 
 

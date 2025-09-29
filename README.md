@@ -32,4 +32,4 @@ You are free to use, modify, and redistribute it under the same terms.
 
 ---
 
-✊ Glory to Ukraine!
+✊ Good will triumph over evil!
