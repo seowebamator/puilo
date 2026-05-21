@@ -3,7 +3,7 @@
  * Plugin Name:         Puilo
  * Plugin URI:          https://www.helper-wp.com/plugins/puilo/
  * Description:         This plugin replaces the surname of Russian dictator Vladimir Putin in WordPress publications. More see <a href="https://en.wikipedia.org/wiki/Putin_khuilo!" target="_blank">in Wikipedia</a>.
- * Version:             1.3.3
+ * Version:             1.3.4
  * Requires at least:   5.2
  * Requires PHP:        7.4
  * Author:              Webamator
@@ -37,7 +37,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 define( 'PUILO_PLUGIN_FILE', __FILE__ );
-define( 'PUILO_PLUGIN_VERSION', '1.3.3' );
+define( 'PUILO_PLUGIN_VERSION', '1.3.4' );
 
 require_once plugin_dir_path( PUILO_PLUGIN_FILE ) . 'includes/puilo-install.php';
 require_once plugin_dir_path( PUILO_PLUGIN_FILE ) . 'includes/puilo-admin.php';

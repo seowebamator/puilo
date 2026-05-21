@@ -3,9 +3,9 @@ Contributors: Webamator
 Donate link: https://www.paypal.com/donate/?hosted_button_id=E3PFX4WXM3BMN
 Tags: rename, dictator
 Requires at least: 5.2
-Tested up to: 6.8
+Tested up to: 7
 Requires PHP: 7.4
-Stable tag: 1.3.3
+Stable tag: 1.3.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -48,7 +48,13 @@ Please report it via the [Plugin page on my blog](https://www.helper-wp.com/plug
 
 For more information, see https://www.helper-wp.com/plugins/puilo/
 
+= 1.3.4 =
+
+* NEW: Tested for WP 6.8+ 
+* IMPROVED: Enhanced sanitization and escaping for improved security
+
 = 1.3.3 =
+
 * IMPROVED: Small refactored code for better readability
 
 = 1.3.2 =
@@ -82,6 +88,10 @@ For more information, see https://www.helper-wp.com/plugins/puilo/
 * Write simple plugin.
 
 == Upgrade Notice ==
+
+= 1.3.4 =
+
+This version is tested up to WordPress 7.
 
 = 1.3.3 =
 

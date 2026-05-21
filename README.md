@@ -14,7 +14,7 @@
 ---
 
 ## Installation
-1. Download the plugin from GitHub or WordPress.org (censored version).
+1. Download the plugin from GitHub or plugin page on my site.
 2. Upload it to your `/wp-content/plugins/` directory.
 3. Activate via **Plugins → Installed Plugins** in your WP Admin.
 
@@ -27,7 +27,7 @@ You are free to use, modify, and redistribute it under the same terms.
 ---
 
 ## Links
-- 🔗 [Plugin page on WordPress.org (censored version)](https://wordpress.org/plugins/puilo/)  
+- 🔗 [Plugin page](https://www.helper-wp.com/plugins/puilo/) 
 - 🔗 [Wikipedia article](https://en.wikipedia.org/wiki/Putin_khuilo!)  
 
 ---
